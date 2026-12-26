@@ -1,0 +1,8 @@
+{
+  "name": "CalcX Pro",
+  "description": "CalcX Pro (MR Calculator) V3 — White Liquid Glass calculator with scientific math lab, graph plotter, converters, special calculators, customizable navigation, multilingual RTL support, Download Center, feedback system, SAF file manager, and AES-256-GCM encrypted file vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

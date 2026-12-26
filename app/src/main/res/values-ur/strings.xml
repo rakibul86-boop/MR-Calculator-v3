@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">CalcX Pro</string>
+    <string name="app_alt_branding">MR Calculator</string>
+    <string name="nav_calc">کیلکولیٹر</string>
+    <string name="nav_calc_short">حساب</string>
+    <string name="nav_scientific">سائنسی</string>
+    <string name="nav_scientific_short">سائنسی</string>
+    <string name="nav_converter">کنورٹر</string>
+    <string name="nav_converter_short">تبدیل</string>
+    <string name="nav_tools">خصوصی ٹولز</string>
+    <string name="nav_tools_short">ٹولز</string>
+    <string name="nav_history">تاریخچہ</string>
+    <string name="nav_vault">فائل والٹ</string>
+    <string name="nav_vault_short">والٹ</string>
+    <string name="nav_settings">ترتیبات</string>
+    <string name="nav_more">مزید</string>
+    <string name="nav_downloads">ڈاؤن لوڈ سینٹر</string>
+    <string name="nav_about">ایپ کے بارے میں</string>
+    <string name="nav_privacy">پرائیویسی پالیسی</string>
+    <string name="nav_licenses">اوپن سورس لائسنس</string>
+    <string name="nav_permissions">ایپ اجازت نامے</string>
+    <string name="nav_sysinfo">سسٹم معلومات</string>
+    <string name="nav_admin">ایڈمن پینل</string>
+    <string name="nav_style_title">نیویگیشن اسٹائل</string>
+    <string name="nav_style_bottom">نیچے کی بار</string>
+    <string name="nav_style_drawer">ڈراور</string>
+    <string name="nav_style_floating">فلوٹنگ</string>
+
+    <string name="action_back">واپس</string>
+    <string name="action_close">بند کریں</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="action_ok">ٹھیک ہے</string>
+    <string name="action_submit">جمع کرائیں</string>
+    <string name="action_refresh">ریفریش</string>
+    <string name="action_copy">کاپی کریں</string>
+    <string name="action_paste">پیسٹ کریں</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_share">ایپ شیئر کریں</string>
+    <string name="action_rate">ریٹ کریں</string>
+    <string name="action_check_updates">اپ ڈیٹس دیکھیں</string>
+    <string name="action_copied">کلپ بورڈ پر کاپی ہو گیا</string>
+
+    <string name="vault_title">محفوظ فائل والٹ</string>
+    <string name="file_manager_title">فائل مینیجر</string>
+    <string name="history_title">حساب کی تاریخ</string>
+    <string name="settings_title">ترتیبات</string>
+    <string name="about_title">ایپ کے بارے میں</string>
+    <string name="download_center_title">ڈاؤن لوڈ سینٹر</string>
+    <string name="ask_question_title">سوال پوچھیں</string>
+    <string name="bug_report_title">بگ رپورٹ</string>
+    <string name="hub_title">ہب اور سیکیورٹی</string>
+
+    <string name="section_appearance">ظاہری شکل</string>
+    <string name="section_calculator">کیلکولیٹر</string>
+    <string name="section_navigation">نیویگیشن</string>
+    <string name="section_security">والٹ اور سیکیورٹی</string>
+    <string name="section_info_legal">ایپ معلومات اور قانونی</string>
+
+    <string name="theme_title">تھیم</string>
+    <string name="theme_system">سسٹم</string>
+    <string name="theme_light">لائٹ</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="liquid_glass_mode">لیکوئڈ گلاس موڈ</string>
+    <string name="liquid_glass_desc">سفید فراسٹڈ گلاس، ریفلیکشن اور بلر</string>
+    <string name="language_title">زبان</string>
+    <string name="language_dialog_title">زبان کا انتخاب</string>
+    <string name="vibration_feedback">وائبریشن فیڈبیک</string>
+    <string name="sound_effects">ساؤنڈ ایفیکٹس</string>
+    <string name="thousands_separator">ہزار جداکار</string>
+    <string name="angle_unit">زاویہ اکائی</string>
+
+    <string name="btn_source_code">سورس کوڈ</string>
+    <string name="btn_telegram_support">ٹیلیگرام سپورٹ</string>
+    <string name="btn_ask_question">سوال پوچھیں</string>
+    <string name="btn_official_website">آفیشل ویب سائٹ</string>
+    <string name="btn_telegram_channel">ٹیلیگرام چینل</string>
+    <string name="btn_whatsapp_channel">واٹس ایپ چینل</string>
+    <string name="btn_youtube">یوٹیوب</string>
+    <string name="btn_github_repo">گٹ ہب ریپوزٹری</string>
+    <string name="btn_bug_report">بگ رپورٹ</string>
+    <string name="btn_privacy_policy">پرائیویسی پالیسی</string>
+    <string name="btn_terms">شرائط و ضوابط</string>
+    <string name="btn_contact_dev">ڈویلپر سے رابطہ کریں</string>
+
+    <string name="msg_link_not_configured">یہ لنک ابھی ایڈمن کی طرف سے سیٹ نہیں کیا گیا۔</string>
+    <string name="msg_invalid_url">حفاظت کے لیے غلط یا غیر HTTPS لنک بلاک کر دیا گیا ہے۔</string>
+    <string name="msg_offline">آف لائن موڈ — محفوظ مقامی ڈیٹا استعمال ہو رہا ہے۔</string>
+    <string name="error_division_by_zero">صفر سے تقسیم نہیں کی جا سکتی</string>
+    <string name="error_invalid_expression">غلط عبارت</string>
+    <string name="vault_recovery_warning">CalcX Pro آپ کی فائلوں کو AES-256-GCM سے مقامی طور پر خفیہ کرتا ہے۔ پاس ورڈ یا فائلیں کبھی اپ لوڈ نہیں ہوتیں۔</string>
+    <string name="app_locked_title">CalcX Pro مقفل ہے</string>
+    <string name="app_locked_subtitle">جاری رکھنے کے لیے اپنا والٹ پاس ورڈ یا پن درج کریں۔</string>
+    <string name="unlock_button">ان لاک کریں</string>
+    <string name="use_biometric">بائیومیٹرک استعمال کریں</string>
+</resources>

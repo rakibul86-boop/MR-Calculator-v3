@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">CalcX Pro</string>
+    <string name="app_alt_branding">MR Calculator</string>
+    <string name="nav_calc">الآلة الحاسبة</string>
+    <string name="nav_calc_short">حساب</string>
+    <string name="nav_scientific">العلمية</string>
+    <string name="nav_scientific_short">علمي</string>
+    <string name="nav_converter">المحول</string>
+    <string name="nav_converter_short">تحويل</string>
+    <string name="nav_tools">أدوات خاصة</string>
+    <string name="nav_tools_short">أدوات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_vault">خزنة الملفات</string>
+    <string name="nav_vault_short">الخزنة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_more">المزيد</string>
+    <string name="nav_downloads">مركز التنزيلات</string>
+    <string name="nav_about">حول التطبيق</string>
+    <string name="nav_privacy">سياسة الخصوصية</string>
+    <string name="nav_licenses">تراخيص المصدر المفتوح</string>
+    <string name="nav_permissions">أذونات التطبيق</string>
+    <string name="nav_sysinfo">معلومات النظام</string>
+    <string name="nav_admin">لوحة المسؤول</string>
+    <string name="nav_style_title">نمط التنقل</string>
+    <string name="nav_style_bottom">شريط سفلي</string>
+    <string name="nav_style_drawer">قائمة جانبية</string>
+    <string name="nav_style_floating">شريط عائم</string>
+
+    <string name="action_back">رجوع</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_ok">موافق</string>
+    <string name="action_submit">إرسال</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_paste">لصق</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_share">مشاركة التطبيق</string>
+    <string name="action_rate">تقييم التطبيق</string>
+    <string name="action_check_updates">التحقق من التحديثات</string>
+    <string name="action_copied">تم النسخ إلى الحافظة</string>
+
+    <string name="vault_title">خزنة الملفات الآمنة</string>
+    <string name="file_manager_title">مدير الملفات</string>
+    <string name="history_title">سجل الحسابات</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="about_title">حول التطبيق</string>
+    <string name="download_center_title">مركز التنزيلات</string>
+    <string name="ask_question_title">اطرح سؤالاً</string>
+    <string name="bug_report_title">الإبلاغ عن خطأ</string>
+    <string name="hub_title">المركز والأمان</string>
+
+    <string name="section_appearance">المظهر</string>
+    <string name="section_calculator">الآلة الحاسبة</string>
+    <string name="section_navigation">التنقل</string>
+    <string name="section_security">الخزنة والأمان</string>
+    <string name="section_info_legal">معلومات التطبيق والقانونية</string>
+
+    <string name="theme_title">السمة</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="liquid_glass_mode">وضع الزجاج السائل</string>
+    <string name="liquid_glass_desc">أسطح بيضاء زجاجية شفافة وانعكاسات وضبابية</string>
+    <string name="language_title">اللغة</string>
+    <string name="language_dialog_title">تفضيل اللغة</string>
+    <string name="vibration_feedback">الاهتزاز اللمسي</string>
+    <string name="sound_effects">المؤثرات الصوتية</string>
+    <string name="thousands_separator">فاصل الآلاف</string>
+    <string name="angle_unit">وحدة الزاوية</string>
+
+    <string name="btn_source_code">الكود المصدري</string>
+    <string name="btn_telegram_support">دعم تيليجرام</string>
+    <string name="btn_ask_question">اطرح سؤالاً</string>
+    <string name="btn_official_website">الموقع الرسمي</string>
+    <string name="btn_telegram_channel">قناة تيليجرام</string>
+    <string name="btn_whatsapp_channel">قناة واتساب</string>
+    <string name="btn_youtube">يوتيوب</string>
+    <string name="btn_github_repo">مستودع جيت هب</string>
+    <string name="btn_bug_report">الإبلاغ عن خطأ</string>
+    <string name="btn_privacy_policy">سياسة الخصوصية</string>
+    <string name="btn_terms">الشروط والأحكام</string>
+    <string name="btn_contact_dev">تواصل مع المطور</string>
+
+    <string name="msg_link_not_configured">لم يتم إعداد هذا الرابط من قبل المسؤول بعد.</string>
+    <string name="msg_invalid_url">تم حظر رابط غير صالح أو غير HTTPS لحمايتك.</string>
+    <string name="msg_offline">وضع عدم الاتصال — يتم استخدام البيانات المحلية المحفوظة.</string>
+    <string name="error_division_by_zero">لا يمكن القسمة على صفر</string>
+    <string name="error_invalid_expression">تعبير غير صالح</string>
+    <string name="vault_recovery_warning">يقوم CalcX Pro بتشفير ملفاتك محليًا باستخدام AES-256-GCM. لا يتم رفع كلمات المرور أو الملفات مطلقًا.</string>
+    <string name="app_locked_title">CalcX Pro مقفل</string>
+    <string name="app_locked_subtitle">أدخل كلمة مرور أو رمز الخزنة للمتابعة.</string>
+    <string name="unlock_button">فتح القفل</string>
+    <string name="use_biometric">استخدام البصمة</string>
+</resources>

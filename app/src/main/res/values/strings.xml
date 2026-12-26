@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">CalcX Pro</string>
+    <string name="app_alt_branding">MR Calculator</string>
+    <string name="nav_calc">Calculator</string>
+    <string name="nav_calc_short">Calc</string>
+    <string name="nav_scientific">Scientific</string>
+    <string name="nav_scientific_short">Sci</string>
+    <string name="nav_converter">Converter</string>
+    <string name="nav_converter_short">Convert</string>
+    <string name="nav_tools">Special Tools</string>
+    <string name="nav_tools_short">Tools</string>
+    <string name="nav_history">History</string>
+    <string name="nav_vault">File Vault</string>
+    <string name="nav_vault_short">Vault</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_more">More</string>
+    <string name="nav_downloads">Download Center</string>
+    <string name="nav_about">About App</string>
+    <string name="nav_privacy">Privacy Policy</string>
+    <string name="nav_licenses">Open Source Licenses</string>
+    <string name="nav_permissions">App Permissions</string>
+    <string name="nav_sysinfo">System Information</string>
+    <string name="nav_admin">Admin Panel</string>
+    <string name="nav_style_title">Navigation Style</string>
+    <string name="nav_style_bottom">Bottom Bar</string>
+    <string name="nav_style_drawer">Drawer</string>
+    <string name="nav_style_floating">Floating</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_submit">Submit</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share App</string>
+    <string name="action_rate">Rate App</string>
+    <string name="action_check_updates">Check for Updates</string>
+    <string name="action_copied">Copied to clipboard</string>
+
+    <string name="vault_title">Secure File Vault</string>
+    <string name="file_manager_title">File Manager</string>
+    <string name="history_title">Calculation History</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About App</string>
+    <string name="download_center_title">Download Center</string>
+    <string name="ask_question_title">Ask a Question</string>
+    <string name="bug_report_title">Bug Report</string>
+    <string name="hub_title">Hub &amp; Security</string>
+
+    <string name="section_appearance">Appearance</string>
+    <string name="section_calculator">Calculator</string>
+    <string name="section_navigation">Navigation</string>
+    <string name="section_security">Vault &amp; Security</string>
+    <string name="section_info_legal">App Information &amp; Legal</string>
+
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="liquid_glass_mode">Liquid Glass Mode</string>
+    <string name="liquid_glass_desc">Soft white frosted surfaces, reflections &amp; blur</string>
+    <string name="language_title">Language</string>
+    <string name="language_dialog_title">Language Preference</string>
+    <string name="vibration_feedback">Vibration Feedback</string>
+    <string name="sound_effects">Sound Effects</string>
+    <string name="thousands_separator">Thousands Separator</string>
+    <string name="angle_unit">Angle Unit</string>
+
+    <string name="btn_source_code">Source Code</string>
+    <string name="btn_telegram_support">Telegram Support</string>
+    <string name="btn_ask_question">Ask a Question</string>
+    <string name="btn_official_website">Official Website</string>
+    <string name="btn_telegram_channel">Telegram Channel</string>
+    <string name="btn_whatsapp_channel">WhatsApp Channel</string>
+    <string name="btn_youtube">YouTube</string>
+    <string name="btn_github_repo">GitHub Repository</string>
+    <string name="btn_bug_report">Bug Report</string>
+    <string name="btn_privacy_policy">Privacy Policy</string>
+    <string name="btn_terms">Terms &amp; Conditions</string>
+    <string name="btn_contact_dev">Contact Developer</string>
+
+    <string name="msg_link_not_configured">This link has not been configured by the administrator yet.</string>
+    <string name="msg_invalid_url">Invalid or non-HTTPS URL blocked for your safety.</string>
+    <string name="msg_offline">Offline mode — using cached local data.</string>
+    <string name="error_division_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="vault_recovery_warning">CalcX Pro (MR Calculator) encrypts your files locally with AES-256-GCM. Neither passwords nor files are ever uploaded. If you lose BOTH your password and recovery code, your encrypted files cannot be recovered.</string>
+    <string name="app_locked_title">CalcX Pro Locked</string>
+    <string name="app_locked_subtitle">Enter your vault password or PIN to continue.</string>
+    <string name="unlock_button">Unlock</string>
+    <string name="use_biometric">Use Biometric</string>
+</resources>
